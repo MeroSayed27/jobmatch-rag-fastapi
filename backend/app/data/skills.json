@@ -1,0 +1,8 @@
+{
+  "programming_languages": ["Python", "JavaScript", "TypeScript", "SQL", "Java", "C++"],
+  "frameworks": ["FastAPI", "Django", "Flask", "React", "Vue.js", "Node.js"],
+  "tools": ["Docker", "Git", "Kubernetes", "AWS", "PostgreSQL", "MongoDB"],
+  "ai_ml": ["RAG", "LLM", "Machine Learning", "NLP", "Vector Database", "Embeddings"],
+  "frontend": ["HTML", "CSS", "JavaScript", "React", "Tailwind"],
+  "data": ["Data Analysis", "Pandas", "SQL", "Power BI", "Statistics"]
+}
